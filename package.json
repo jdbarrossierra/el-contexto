@@ -1,0 +1,24 @@
+{
+  "name": "tiktokstudio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Videos verticales para redes sociales creados con Remotion",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts InflationDemo out/inflacion.mp4 --codec=h264 --pixel-format=yuv420p --concurrency=2 --x264-preset=veryfast --crf=18",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.548",
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  }
+}

@@ -1,0 +1,302 @@
+.stage {
+  --background: #0a1512;
+  --panel: #101f1b;
+  --line: #2d423a;
+  --white: #f1f7f3;
+  --muted: #b6c8be;
+  --mint: #8af2bd;
+  --red: #ff8585;
+  --left: 84px;
+  --right: 122px;
+
+  overflow: hidden;
+  color: var(--white);
+  background: radial-gradient(ellipse at 14% 5%, #192e25 0%, var(--background) 58%);
+  font-family: 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+}
+
+.stage *,
+.stage *::before,
+.stage *::after {
+  box-sizing: border-box;
+}
+
+.stage-header {
+  position: absolute;
+  top: 173px;
+  left: var(--left);
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  color: var(--muted);
+  font-size: 27px;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.header-mark {
+  width: 31px;
+  height: 7px;
+  border-radius: 4px;
+  background: var(--mint);
+}
+
+.scene {
+  position: absolute;
+  top: 304px;
+  right: var(--right);
+  left: var(--left);
+}
+
+.headline {
+  margin: 0;
+  font-size: 144px;
+  font-weight: 780;
+  letter-spacing: -0.065em;
+  line-height: 0.98;
+}
+
+.hook-headline {
+  font-size: 152px;
+}
+
+.mint {
+  color: var(--mint);
+}
+
+.panel {
+  border: 2px solid var(--line);
+  border-radius: 30px;
+  background: var(--panel);
+}
+
+.hook-graphic {
+  margin-top: 82px;
+}
+
+.trend-panel {
+  padding: 37px 42px 31px;
+}
+
+.chart-heading {
+  font-size: 37px;
+  font-weight: 660;
+  letter-spacing: -0.025em;
+}
+
+.trend-chart {
+  display: block;
+  width: 100%;
+  margin-top: 27px;
+}
+
+.chart-grid {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 2px;
+}
+
+.trend-line {
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 9px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.axis-label {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 27px;
+  text-align: right;
+}
+
+.axis-label span {
+  margin-left: 8px;
+  color: var(--mint);
+}
+
+.product-reveal {
+  margin: 42px 0 45px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.products li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  min-height: 84px;
+  border: 2px solid var(--line);
+  border-radius: 19px;
+  color: var(--muted);
+  background: #152721;
+  font-size: 32px;
+  font-weight: 590;
+}
+
+.products svg {
+  width: 43px;
+  height: 43px;
+  fill: none;
+  stroke: var(--mint);
+  stroke-width: 2.2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.price-comparison {
+  display: grid;
+  gap: 18px;
+}
+
+.price-card {
+  --price-color: var(--mint);
+  padding: 25px 35px 29px;
+}
+
+.price-card--accent {
+  --price-color: var(--red);
+  border-color: #79464a;
+  background: #261d1e;
+}
+
+.price-label {
+  color: var(--muted);
+  font-size: 29px;
+  font-weight: 650;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+}
+
+.price {
+  margin: 0 0 18px;
+  color: var(--price-color);
+  font-size: 92px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+.price-track,
+.progress-track {
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--line);
+}
+
+.price-card--accent .price-track {
+  background: #4b3133;
+}
+
+.price-track {
+  height: 10px;
+}
+
+.price-fill,
+.progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  transform-origin: left center;
+  background: var(--price-color, var(--mint));
+}
+
+.increase {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 35px;
+}
+
+.increase strong {
+  padding: 9px 20px 11px;
+  border: 2px solid #79464a;
+  border-radius: 14px;
+  color: var(--red);
+  background: #261d1e;
+  font-size: 43px;
+  font-weight: 740;
+  line-height: 1;
+}
+
+.definition {
+  margin-top: 38px;
+  color: var(--muted);
+  font-size: 49px;
+  font-weight: 520;
+  letter-spacing: -0.022em;
+  line-height: 1.2;
+}
+
+.definition p,
+.takeaway p {
+  margin: 0;
+}
+
+.effects {
+  display: grid;
+  gap: 16px;
+  margin: 52px 0;
+}
+
+.effect {
+  display: flex;
+  min-height: 134px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 23px 31px 23px 37px;
+  font-size: 44px;
+  font-weight: 640;
+  letter-spacing: -0.025em;
+}
+
+.trend-arrow {
+  width: 61px;
+  height: 53px;
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 5px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.trend-arrow--down {
+  transform: scaleY(-1);
+  stroke: var(--mint);
+}
+
+.takeaway {
+  padding: 16px 0 22px 33px;
+  border-left: 7px solid var(--mint);
+  font-size: 49px;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.takeaway strong {
+  display: block;
+  margin-top: 12px;
+  color: var(--mint);
+  font-size: 79px;
+  font-weight: 750;
+}
+
+.progress-track {
+  position: absolute;
+  right: var(--right);
+  bottom: 272px;
+  left: var(--left);
+  height: 8px;
+}
